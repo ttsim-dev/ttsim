@@ -31,7 +31,7 @@ classifiers = [
 dynamic = [ "version" ]
 dependencies = [
   "beartype>=0.18",
-  "dags>=0.7",
+  "dags>=0.8",
   "ipywidgets",
   "jaxtyping>=0.3.11",
   "kaleido>=1.1",
