@@ -4,6 +4,10 @@ This is a record of all past `ttsim` releases and what went into them in reverse
 chronological order. We follow [semantic versioning](https://semver.org/) and all
 releases are available on [Anaconda.org](https://anaconda.org/conda-forge/ttsim).
 
+## Unreleased
+
+- {gh}`169` Require dags >=0.8. ({ghuser}`hmgaudecker`)
+
 ## v1.4.0 — 2026-11-26
 
 - {gh}`165` Require dags >=0.7. ({ghuser}`hmgaudecker`)

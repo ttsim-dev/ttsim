@@ -5,7 +5,7 @@ import inspect
 from collections.abc import Callable, Iterable
 from contextlib import suppress
 from pathlib import Path
-from typing import TYPE_CHECKING, Any, Literal
+from typing import TYPE_CHECKING, Any, Literal, cast
 
 import dags
 import dags.tree as dt
@@ -317,7 +317,7 @@ def _harmonize_main_targets(
     main_targets: Iterable[str | tuple[str, ...]] | NestedTargetDict,
 ) -> list[str]:
     if isinstance(main_targets, dict):
-        out = dt.qnames(main_targets)  # ty: ignore [invalid-argument-type]
+        out = dt.qnames(cast("NestedTargetDict", main_targets))
     elif isinstance(main_targets[0], tuple):  # ty: ignore [not-subscriptable]
         out = [dt.qname_from_tree_path(tp) for tp in main_targets]  # ty: ignore [invalid-argument-type]
     else:
