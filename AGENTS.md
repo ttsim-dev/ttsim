@@ -58,7 +58,8 @@ order:
 
 1. `pixi run -e py314-jax prek run --all-files` (quality checks: linting, formatting,
    yaml, type checking with ty under both backends, etc.)
-1. `pixi run -e py314-jax tests -n 7` (full test suite)
+1. `pixi run -e py314 tests`, then `pixi run -e py314-jax tests-jax` (full test suite on
+   NumPy and on JAX; one suite at a time)
 
 Pre-commit hooks run automatically via pre-commit.ci. Linting uses Ruff with `ALL` rules
 enabled.
@@ -167,3 +168,6 @@ define conventions that ttsim implements:
 - **GEP 6**: Unified architecture (namespaces, qualified names, `start_date`/`end_date`
   for functions)
 - **GEP 7**: User interface (`main()` function, `MainTarget`, input/output handling)
+- **GEP 8**: Piecewise polynomials
+- **GEP 9**: Runtime type checking and the split into user and canonical types
+- **GEP 10**: Units and dimensionality
